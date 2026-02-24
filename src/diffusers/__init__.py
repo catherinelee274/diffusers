@@ -186,6 +186,7 @@ else:
             "AutoencoderDC",
             "AutoencoderKL",
             "AutoencoderKLAllegro",
+            "AutoencoderUL",
             "AutoencoderKLCogVideoX",
             "AutoencoderKLCosmos",
             "AutoencoderKLFlux2",
@@ -279,6 +280,8 @@ else:
             "UNetControlNetXSModel",
             "UNetMotionModel",
             "UNetSpatioTemporalConditionModel",
+            "ULAutoencoderOutput",
+            "ULEncoderOutput",
             "UVit2DModel",
             "VQModel",
             "WanAnimateTransformer3DModel",
@@ -333,6 +336,7 @@ else:
             "RePaintPipeline",
             "ScoreSdeVePipeline",
             "StableDiffusionMixin",
+            "UnifiedLatentsPipeline",
         ]
     )
     _import_structure["quantizers"] = ["DiffusersQuantizer"]
@@ -954,6 +958,9 @@ if TYPE_CHECKING or DIFFUSERS_SLOW_IMPORT:
             AutoencoderKL,
             AutoencoderKLAllegro,
             AutoencoderKLCogVideoX,
+            AutoencoderUL,
+            ULAutoencoderOutput,
+            ULEncoderOutput,
             AutoencoderKLCosmos,
             AutoencoderKLFlux2,
             AutoencoderKLHunyuanImage,
@@ -1098,6 +1105,7 @@ if TYPE_CHECKING or DIFFUSERS_SLOW_IMPORT:
             RePaintPipeline,
             ScoreSdeVePipeline,
             StableDiffusionMixin,
+            UnifiedLatentsPipeline,
         )
         from .quantizers import DiffusersQuantizer
         from .schedulers import (
